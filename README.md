@@ -1,5 +1,7 @@
 # R0ice Community Reader
 
+![CI](https://github.com/SethR0ice/r0ice-community-reader/actions/workflows/ci.yml/badge.svg)
+
 A small background app that lets a volunteer's idle GPU help read and summarize public-domain wisdom books (Aristotle, Marcus Aurelius, Franklin, and more) for [R0ice's Wisdom Farm](https://r0ice.com/resource-team/) -- the same spirit as Folding@home or BOINC, just for books instead of proteins.
 
 This is the real, running source -- what you read here is exactly what a volunteer's machine executes. Nothing is hidden.

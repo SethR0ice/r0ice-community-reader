@@ -3,6 +3,9 @@
   "version": "0.4.4",
   "description": "A small background app that lets a volunteer's idle GPU help summarize public-domain books for R0ice's Wisdom Farm archive -- reports hardware capacity, does nothing without consent, pauses itself while you're gaming or streaming.",
   "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
